@@ -1,0 +1,28 @@
+# Configuration Netlify — site statique, aucun build nécessaire.
+[build]
+  publish = "."
+  command = ""
+
+# Cache long pour les fichiers qui ne changent qu'en cas de remplacement.
+[[headers]]
+  for = "/images/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000"
+
+[[headers]]
+  for = "/css/*"
+  [headers.values]
+    Cache-Control = "public, max-age=86400"
+
+[[headers]]
+  for = "/js/*"
+  [headers.values]
+    Cache-Control = "public, max-age=86400"
+
+# La page d'accueil doit toujours être fraîche (site en une seule page).
+[[headers]]
+  for = "/"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
