@@ -32,7 +32,7 @@ Vous y trouverez, dans l'ordre :
 
 | Section du fichier | Ce qu'elle contient |
 |---|---|
-| `contact` | e-mail, téléphone, WhatsApp, zone desservie, horaires, Instagram |
+| `contact` | e-mail et téléphone (une seule ligne chacun), zone desservie, horaires, Instagram |
 | `chiffres` | le bandeau « 12 ans / 300+ / 5 / 40 km » de l'accueil |
 | `encart` | le chiffre affiché dans la pastille posée sur la photo d'accueil |
 | `services` | les 5 spécialités : titres, descriptions, **tarifs**, photos |
@@ -68,17 +68,46 @@ Si le site s'affiche vide après une modification, c'est presque toujours qu'un
 guillemet ou une virgule manque : revenez à la version précédente et
 recommencez ligne par ligne.
 
-### ⚠️ Données fictives à remplacer avant la mise en ligne
+### Changer l'e-mail ou le téléphone : une seule ligne à chaque fois
 
-L'adresse **bonjour@naoualnaima.ma** et le numéro **+212 6 00 00 00 00** sont
-des exemples. Ils sont signalés par le mot `PLACEHOLDER` en haut de `js/data.js`.
-Le téléphone apparaît à **trois endroits** qu'il faut modifier ensemble :
+Les coordonnées actuellement en place sont **nouna.cheikhaoui@gmail.com** et
+**06 76 99 68 12**.
+
+**L'e-mail ne s'écrit qu'une fois**, tout en haut de la section `contact` :
 
 ```js
-telephoneAffiche: "+212 6 00 00 00 00",   // ce qui s'affiche à l'écran
-telephoneLien:    "+212600000000",        // pour le bouton « appeler »
-whatsapp:         "212600000000",         // pour le lien WhatsApp (sans le +)
+email: "nouna.cheikhaoui@gmail.com",
 ```
+
+Cette seule ligne alimente l'adresse affichée sur la page Contact, celle du pied
+de page et le lien « mailto: » qui ouvre le logiciel de messagerie.
+
+**Le téléphone ne s'écrit qu'une fois lui aussi**, juste en dessous :
+
+```js
+telephone: "+212676996812",
+```
+
+Écrivez-le **au format international, sans espaces** : `+212`, puis le numéro
+sans son zéro initial. Le site en déduit tout seul les trois formes utilisées :
+
+| Forme | Résultat pour `+212676996812` | Où elle apparaît |
+|---|---|---|
+| Affichage | `06 76 99 68 12` | page Contact et pied de page |
+| Lien d'appel | `tel:+212676996812` | clic sur le numéro |
+| Lien WhatsApp | `https://wa.me/212676996812` | bouton « WhatsApp » |
+
+Vous n'avez donc **jamais deux endroits à modifier** : changez la ligne
+`telephone`, et l'affichage, le bouton d'appel et WhatsApp suivent
+automatiquement.
+
+> **Pour aller au bout.** Ces deux coordonnées figurent aussi dans `index.html`,
+> dans le bloc « Données structurées » et dans le message de repli affiché quand
+> JavaScript est désactivé. Le site corrige ces copies tout seul à l'affichage,
+> donc les visiteurs voient toujours la bonne information. Si vous voulez qu'elles
+> soient également justes pour les moteurs de recherche, ouvrez `index.html` et
+> mettez à jour les lignes `"email"`, `"telephone"` (vers la ligne 58) et le bloc
+> `<noscript>` (vers la ligne 100).
 
 Les tarifs, les chiffres (300+ clients, 12 ans) et les témoignages sont repris
 de la maquette : vérifiez-les également.
@@ -141,8 +170,9 @@ photos, ce texte se trouve dans `index.html`, sur la ligne `alt="…"`.
    (le dossier entier, pas les fichiers un par un).
 4. Le site est en ligne en quelques secondes, à une adresse du type
    `nom-aleatoire.netlify.app`.
-5. Dans **Site configuration → Change site name**, choisissez une adresse plus
-   lisible, par exemple `naoual-naima.netlify.app`.
+5. Dans **Site configuration → Change site name**, saisissez **`naoual-naima`**
+   pour obtenir l'adresse `naoual-naima.netlify.app` : c'est celle pour laquelle
+   le site est configuré (voir « L'adresse du site » plus bas).
 
 ### Redéployer après une modification
 
@@ -171,14 +201,19 @@ premier déploiement — il n'y a rien à configurer.
   normal, un message d'erreur proposera alors d'écrire par e-mail.
 - L'offre gratuite de Netlify accepte 100 messages par mois.
 
-### Après la mise en ligne : renseigner l'adresse du site
+### L'adresse du site
 
-Une fois l'adresse définitive connue, ouvrez `index.html` et remplacez partout
-`https://naoualnaima.netlify.app` par votre vraie adresse. Elle apparaît à
-**cinq endroits**, tous situés dans les 60 premières lignes du fichier
-(`canonical`, `og:url`, `og:image`, `twitter:image`, et deux fois dans le bloc
-« Données structurées »). Cela permet un affichage correct de l'aperçu lors des
-partages sur WhatsApp, Facebook, Instagram et LinkedIn.
+Le site est configuré pour l'adresse **https://naoual-naima.netlify.app**.
+Choisissez donc bien `naoual-naima` dans **Site configuration → Change site
+name** : c'est ce qui permet un affichage correct de l'aperçu (titre, texte et
+photo) lors des partages sur WhatsApp, Facebook, Instagram et LinkedIn.
+
+Si vous changez d'adresse plus tard — un nom de domaine personnalisé, par
+exemple — ouvrez `index.html` et remplacez partout
+`https://naoual-naima.netlify.app` par la nouvelle. Elle apparaît à **six
+endroits**, tous situés dans les 60 premières lignes du fichier : `canonical`,
+`og:url`, `og:image`, `twitter:image`, puis `"url"` et `"image"` dans le bloc
+« Données structurées ».
 
 ---
 

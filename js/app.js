@@ -28,6 +28,48 @@
       .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
   }
 
+  /* -----------------------------------------------------------------------
+     Formes dérivées du téléphone et de l'e-mail.
+     Chacun n'est écrit qu'une fois dans js/data.js ; tout le reste est
+     calculé ici, pour qu'une future modification n'ait lieu qu'à un endroit.
+     ----------------------------------------------------------------------- */
+
+  /* Chiffres seuls : "+212 676 99 68 12" -> "212676996812" (lien WhatsApp). */
+  function telChiffres() {
+    return String((D.contact && D.contact.telephone) || '').replace(/\D/g, '');
+  }
+
+  /* Lien d'appel : "tel:+212676996812". */
+  function telLien() {
+    var d = telChiffres();
+    return d ? 'tel:+' + d : '';
+  }
+
+  /* Lien WhatsApp : "https://wa.me/212676996812". */
+  function whatsappLien() {
+    var d = telChiffres();
+    return d ? 'https://wa.me/' + d : '';
+  }
+
+  /* Affichage à l'écran : un numéro marocain international devient sa forme
+     nationale groupée par deux ("+212676996812" -> "06 76 99 68 12").
+     Pour tout autre pays, le numéro est affiché tel qu'il est écrit. */
+  function telAffiche() {
+    var brut = String((D.contact && D.contact.telephone) || '').trim();
+    if (!/^\+212/.test(brut)) return brut;
+    var national = '0' + telChiffres().slice(3);
+    return national.replace(/(\d{2})(?=\d)/g, '$1 ');
+  }
+
+  function emailAdresse() {
+    return String((D.contact && D.contact.email) || '').trim();
+  }
+
+  function emailLien() {
+    var a = emailAdresse();
+    return a ? 'mailto:' + a : '';
+  }
+
   /* =========================================================================
      1. CONSTRUCTION DES CONTENUS
      ========================================================================= */
@@ -166,17 +208,17 @@
   /* -- Coordonnées : page Contact, bandeau zone, pied de page ------------- */
   function renderContact() {
     var c = D.contact || {};
-    var telHref = 'tel:' + String(c.telephoneLien || '').replace(/\s/g, '');
-    var waHref = 'https://wa.me/' + String(c.whatsapp || '').replace(/\D/g, '');
+    var mail = emailAdresse(), mailHref = emailLien();
+    var tel = telAffiche(), telHref = telLien(), waHref = whatsappLien();
 
     /* Blocs d'information de la page Contact */
     var box = el('infos-contact');
     if (box) {
       box.innerHTML =
         infoItem('Zone desservie', esc(c.zone)) +
-        infoItem('Email', '<a href="mailto:' + esc(c.email) + '">' + esc(c.email) + '</a>') +
+        infoItem('Email', '<a href="' + esc(mailHref) + '">' + esc(mail) + '</a>') +
         infoItem('Téléphone / WhatsApp',
-          '<a href="' + esc(telHref) + '">' + esc(c.telephoneAffiche) + '</a>' +
+          '<a href="' + esc(telHref) + '">' + esc(tel) + '</a>' +
           '<span class="info-sep" aria-hidden="true">·</span>' +
           '<a href="' + esc(waHref) + '" target="_blank" rel="noopener">WhatsApp</a>') +
         infoItem('Créneaux', esc(c.creneaux));
@@ -190,8 +232,8 @@
     var foot = el('footer-contact');
     if (foot) {
       var html = '<span class="footer-heading">Contact</span>' +
-        '<a class="footer-link" href="mailto:' + esc(c.email) + '">' + esc(c.email) + '</a>' +
-        '<a class="footer-link" href="' + esc(telHref) + '">' + esc(c.telephoneAffiche) + '</a>';
+        '<a class="footer-link" href="' + esc(mailHref) + '">' + esc(mail) + '</a>' +
+        '<a class="footer-link" href="' + esc(telHref) + '">' + esc(tel) + '</a>';
       if (c.instagram) {
         html += '<a class="footer-link" href="' + esc(c.instagram) + '" target="_blank" rel="noopener">Instagram</a>';
       }
@@ -209,6 +251,27 @@
 
     /* Année du copyright */
     if (el('annee')) el('annee').textContent = new Date().getFullYear();
+  }
+
+  /* -----------------------------------------------------------------------
+     Les coordonnées sont aussi recopiées dans le bloc de données structurées
+     de index.html, que les moteurs de recherche lisent. On le réaligne ici sur
+     js/data.js : modifier l'e-mail ou le téléphone dans ce seul fichier suffit
+     donc aussi pour le référencement.
+
+     (Le repli affiché quand JavaScript est désactivé, lui, ne peut pas être
+     mis à jour ainsi : par définition aucun script ne s'exécute dans ce cas.
+     Ses coordonnées sont écrites en clair dans index.html — voir le README.)
+     ----------------------------------------------------------------------- */
+  function syncDonneesStructurees() {
+    var ld = document.querySelector('script[type="application/ld+json"]');
+    if (!ld) return;
+    try {
+      var data = JSON.parse(ld.textContent);
+      data.email = emailAdresse();
+      data.telephone = telChiffres() ? '+' + telChiffres() : '';
+      ld.textContent = JSON.stringify(data, null, 2);
+    } catch (e) { /* JSON modifié à la main : on n'y touche pas */ }
   }
 
   function infoItem(label, valueHtml) {
@@ -465,9 +528,8 @@
         })
         .catch(function () {
           if (status) {
-            var mail = (D.contact && D.contact.email) || '';
             status.innerHTML = 'L’envoi a échoué. Réessayez dans un instant, ou écrivez directement à ' +
-                               '<a href="mailto:' + esc(mail) + '">' + esc(mail) + '</a>.';
+                               '<a href="' + esc(emailLien()) + '">' + esc(emailAdresse()) + '</a>.';
             status.hidden = false;
           }
         })
@@ -491,6 +553,7 @@
     renderPrincipes();
     renderServicesDetail();
     renderContact();
+    syncDonneesStructurees();
 
     initMenu();
     initForm();

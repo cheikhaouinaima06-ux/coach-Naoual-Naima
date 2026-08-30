@@ -4,16 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<!-- ⚠️ APRÈS LE DÉPLOIEMENT : remplacez les 3 adresses
-     https://naoualnaima.netlify.app  ci-dessous par l'adresse réelle du site
-     (balises og:url, og:image, twitter:image et lien canonical).
-     Voir la section « Après la mise en ligne » du README.md. -->
+<!-- Adresse du site : https://naoual-naima.netlify.app
+     Si elle change un jour (nom de domaine personnalisé), remplacez-la partout
+     dans ce fichier : lien canonical, balises Open Graph, Twitter Card et bloc
+     « Données structurées ». Voir la section 4 du README.md. -->
 
 <title>Naoual Naima — Coach sportive à Casablanca | Running, musculation, nutrition</title>
 <meta name="description" content="Coach sportive à Casablanca et dans un rayon de 40 km. Running, musculation, fitness et nutrition sportive en séances individuelles, à domicile, en extérieur ou en studio. Premier bilan de 45 minutes offert.">
 <meta name="author" content="Naoual Naima">
 <meta name="theme-color" content="#0B0B0A">
-<link rel="canonical" href="https://naoualnaima.netlify.app/">
+<link rel="canonical" href="https://naoual-naima.netlify.app/">
 
 <!-- Open Graph -->
 <meta property="og:type" content="website">
@@ -21,8 +21,8 @@
 <meta property="og:site_name" content="Naoual Naima — Coach sportive">
 <meta property="og:title" content="Naoual Naima — Coach sportive à Casablanca">
 <meta property="og:description" content="Running, musculation et nutrition sportive. Un accompagnement sur mesure à Casablanca et dans un rayon de 40 km. Premier bilan de 45 minutes offert.">
-<meta property="og:url" content="https://naoualnaima.netlify.app/">
-<meta property="og:image" content="https://naoualnaima.netlify.app/images/og-image.jpg">
+<meta property="og:url" content="https://naoual-naima.netlify.app/">
+<meta property="og:image" content="https://naoual-naima.netlify.app/images/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Coureuse en silhouette au lever du jour, au bord de l’eau">
@@ -31,7 +31,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Naoual Naima — Coach sportive à Casablanca">
 <meta name="twitter:description" content="Running, musculation et nutrition sportive. Séances individuelles à Casablanca et environs. Premier bilan offert.">
-<meta name="twitter:image" content="https://naoualnaima.netlify.app/images/og-image.jpg">
+<meta name="twitter:image" content="https://naoual-naima.netlify.app/images/og-image.jpg">
 
 <!-- Favicon -->
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -53,10 +53,10 @@
   "additionalType": "https://schema.org/SportsActivityLocation",
   "name": "Naoual Naima — Coach sportive",
   "description": "Coach sportive indépendante à Casablanca. Running, musculation, fitness et nutrition sportive, en séances individuelles ou en très petits groupes, à domicile, en extérieur et en studio partenaire.",
-  "url": "https://naoualnaima.netlify.app/",
-  "image": "https://naoualnaima.netlify.app/images/og-image.jpg",
-  "email": "bonjour@naoualnaima.ma",
-  "telephone": "+212600000000",
+  "url": "https://naoual-naima.netlify.app/",
+  "image": "https://naoual-naima.netlify.app/images/og-image.jpg",
+  "email": "nouna.cheikhaoui@gmail.com",
+  "telephone": "+212676996812",
   "priceRange": "380 – 3200 MAD",
   "currenciesAccepted": "MAD",
   "address": {
@@ -95,11 +95,14 @@
 
 <a class="skip-link" href="#contenu">Aller au contenu</a>
 
+<!-- Repli affiché uniquement si JavaScript est désactivé.
+     Les coordonnées y sont écrites en clair : si elles changent dans
+     js/data.js, pensez à les recopier ici (voir la section 2 du README.md). -->
 <noscript>
   <div style="background:#101614; border-bottom:1px solid rgba(244,241,234,0.09); padding:16px 20px; text-align:center; font-family:'Jost',system-ui,sans-serif; font-size:14px; font-weight:300; color:rgba(244,241,234,0.72);">
     Ce site utilise JavaScript pour afficher ses différentes pages. Pour me contacter directement :
-    <a href="mailto:bonjour@naoualnaima.ma" style="color:#C6A664">bonjour@naoualnaima.ma</a> ·
-    <a href="tel:+212600000000" style="color:#C6A664">+212 6 00 00 00 00</a>
+    <a href="mailto:nouna.cheikhaoui@gmail.com" style="color:#C6A664">nouna.cheikhaoui@gmail.com</a> ·
+    <a href="tel:+212676996812" style="color:#C6A664">06 76 99 68 12</a>
   </div>
 </noscript>
 
@@ -341,7 +344,7 @@
             </label>
             <label class="field" for="f-tel">
               <span>Téléphone</span>
-              <input type="tel" id="f-tel" name="telephone" placeholder="+212 6 00 00 00 00"
+              <input type="tel" id="f-tel" name="telephone" placeholder="06 12 34 56 78"
                      autocomplete="tel" aria-describedby="err-tel">
               <span class="field-error" id="err-tel" hidden></span>
             </label>

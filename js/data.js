@@ -15,28 +15,43 @@
      (comme dans « l’entraînement ») : elle ne casse jamais le fichier.
    • Après modification : enregistrez le fichier et redéployez (voir README.md).
 
-   ⚠️  DONNÉES FICTIVES À REMPLACER AVANT LA MISE EN LIGNE
-   Les valeurs marquées « PLACEHOLDER » ci-dessous sont des exemples inventés.
-   Elles doivent impérativement être remplacées par les vraies coordonnées.
+   COORDONNÉES
+   L'e-mail et le téléphone ne s'écrivent qu'UNE SEULE FOIS, tout en haut de la
+   section « contact » ci-dessous. Toutes leurs autres formes — affichage,
+   lien « appeler », lien WhatsApp, lien « mailto: » — en sont déduites
+   automatiquement. Il n'y a donc jamais qu'une ligne à changer pour chacun.
    ============================================================================ */
 
 window.SITE_DATA = {
 
   /* ==========================================================================
-     1. COORDONNÉES  —  ⚠️ PLACEHOLDER : à remplacer par les vraies infos
+     1. COORDONNÉES
      ========================================================================== */
   contact: {
-    // PLACEHOLDER — adresse e-mail fictive
-    email: "bonjour@naoualnaima.ma",
 
-    // PLACEHOLDER — numéro fictif.
-    // « telephoneAffiche » est le numéro tel qu'il apparaît à l'écran.
-    // « telephoneLien » est le même numéro au format international, sans
-    // espaces (il sert au lien « appeler »).
-    // « whatsapp » est le même numéro sans le « + » (il sert au lien WhatsApp).
-    telephoneAffiche: "+212 6 00 00 00 00",
-    telephoneLien: "+212600000000",
-    whatsapp: "212600000000",
+    /* ----------------------------------------------------------------------
+       E-MAIL — UN SEUL ENDROIT À MODIFIER.
+       Cette ligne suffit : l'adresse affichée sur la page Contact, celle du
+       pied de page et le lien « mailto: » en sont tous déduits.
+       ---------------------------------------------------------------------- */
+    email: "nouna.cheikhaoui@gmail.com",
+
+    /* ----------------------------------------------------------------------
+       TÉLÉPHONE — UN SEUL ENDROIT À MODIFIER : la ligne juste en dessous.
+
+       Écrivez le numéro au format international, sans espaces : l'indicatif
+       du pays, puis le numéro privé de son zéro initial.
+           un numéro noté  06 12 34 56 78  s'écrit ici  "+212612345678"
+
+       Le site en déduit tout seul les trois formes dont il a besoin. Pour
+       l'exemple ci-dessus, il produirait :
+           affichage à l'écran ....  06 12 34 56 78
+           lien « appeler » .......  tel:+212612345678
+           lien WhatsApp ..........  https://wa.me/212612345678
+
+       (Numéro hors Maroc : il sera affiché tel que vous l'écrivez ici.)
+       ---------------------------------------------------------------------- */
+    telephone: "+212676996812",
 
     // Zone géographique et horaires
     zone: "Casablanca et environs — rayon de 40 km",
@@ -68,7 +83,7 @@ window.SITE_DATA = {
      court   : phrase courte affichée sur la page d'accueil
      long    : texte complet affiché sur la page Spécialités
      points  : les 3 étiquettes affichées sous le texte
-     prix    : PLACEHOLDER — tarif à confirmer
+     prix    : tarif affiché (repris de la maquette — à confirmer)
      format  : durée / conditions affichées à côté du prix
      image   : nom du fichier dans le dossier /images (sans extension)
      alt     : description de la photo, lue par les lecteurs d'écran
