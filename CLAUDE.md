@@ -48,4 +48,11 @@ Modèle de référence : carrousel « Tu te dis que c'est trop tard pour toi ? �
 
 ### Photos
 - Toujours une vraie photo de Naïma sur la slide 1 (visage visible, souriante, lumière naturelle).
+- Sans lunettes de soleil : regard vers l'objectif (la confiance passe par les yeux).
+- Téléphone à hauteur des yeux (éviter la contre-plongée).
+- Tenues et fonds neutres ou naturels (beige, blanc, kaki, camel), fond simple, lumière de fenêtre.
+- Garder le naturel et le fou rire : c'est la force de Naïma.
+- Cacher les logos de marques visibles (sacs, etc.) au recadrage.
+- Couverture : photo recadrée en bandeau horizontal (~2,7:1), visage au centre.
+- Toujours noter les photos sur 10 avant de les insérer quand Naïma les envoie.
 - Pas d'emoji dans les visuels ; ton chaleureux, tutoiement.
