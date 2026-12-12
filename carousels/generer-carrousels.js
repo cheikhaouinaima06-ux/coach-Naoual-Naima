@@ -33,8 +33,19 @@ const C = {
   {t:'quote', h:'Un Plan B n’est pas un pari.<br><em>C’est un projet organisé.</em>'},
   {t:'cta', h:'Tu veux savoir comment j’ai commencé après 14 ans de pause ?', lines:['📩 Écris « PLAN B » en message privé','🤍 Je te réponds personnellement','🔖 Enregistre ce post pour y revenir']},
  ],
+ '04-relax-take-it-easy': [
+  {t:'cover', k:'Relax · Take it easy', h:'Tu en fais trop. Et personne ne te l’a jamais dit.', s:'Voici <em>7 permissions</em> que je te signe aujourd’hui.'},
+  {t:'skill', n:'01', k:'Le droit de ne pas répondre tout de suite', h:'Ton téléphone n’est pas une urgence. Les messages peuvent attendre.', tag:'Astuce : 30 min en mode avion chaque jour'},
+  {t:'skill', n:'02', k:'Le droit au dîner simple', h:'Une omelette et une salade, c’est un vrai repas.', tag:'Le soir, on vise le simple, pas le parfait'},
+  {t:'skill', n:'03', k:'Le droit de dire non', h:'« Non, je ne peux pas. »<br>La phrase est complète.', tag:'Pas besoin de te justifier'},
+  {t:'skill', n:'04', k:'Le droit de te reposer avant d’être épuisée', h:'Le repos n’est pas une récompense. C’est ton carburant.', tag:'15 min allongée, les jambes contre le mur'},
+  {t:'skill', n:'05', k:'Le droit à une maison pas parfaite', h:'Des jouets au sol, c’est une maison où l’on vit.', tag:'Règle des 10 min de rangement, pas plus'},
+  {t:'skill', n:'06', k:'Le droit de demander de l’aide', h:'Déléguer, ce n’est pas échouer. C’est s’organiser.', tag:'Une petite tâche par personne, chaque soir'},
+  {t:'skill', n:'07', k:'Le droit à un moment rien qu’à toi', h:'Pas pour la maison, pas pour les enfants. Pour toi.', tag:'Note-le dans ton agenda comme un rendez-vous'},
+  {t:'quote', h:'Une femme reposée n’est pas une femme paresseuse.<br><em>C’est une femme qui dure.</em>'},
+  {t:'cta', h:'Laquelle tu t’accordes cette semaine ?', lines:['💬 Écris son numéro en commentaire','📩 Envoie ce post à une femme qui en fait trop','🔖 Enregistre-le pour les jours de rush']},
+ ],
 };
-
 const css = `
 *{box-sizing:border-box;margin:0;padding:0}
 body{background:#000}

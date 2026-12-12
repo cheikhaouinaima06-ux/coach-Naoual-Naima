@@ -62,3 +62,24 @@ Pose des questions d'abord, ne parle du projet SNEP qu'une fois que tu as compri
 - **Pas de promesse de revenus** chiffrée dans tes publications : c'est ce qui rend les gens méfiants envers le marketing de réseau, et c'est encadré par les plateformes.
 - **Pas d'allégation de santé** sur les compléments (« guérit », « soigne », « fait maigrir »…). Parle de ton expérience personnelle et de ta routine, jamais de résultats médicaux.
 - Mets ton lien **www.mysnep.com/212000010** dans ta bio (ou un Linktree), pas dans la légende : les liens ne sont pas cliquables dans les légendes Instagram.
+
+---
+
+## Carrousel 4 : « Relax, take it easy : 7 permissions »
+**Objectif :** créer un lien émotionnel fort, faire partager (« Envoie ce post à une femme qui en fait trop »).
+
+**Légende :**
+> Pendant 14 ans, j'ai cru qu'une bonne mère, une bonne épouse, une bonne femme… ne s'arrêtait jamais.
+> J'avais tort. 🌿
+>
+> On ne peut pas prendre soin des autres avec un réservoir vide. Alors aujourd'hui, je te signe 7 permissions. Garde-les précieusement.
+>
+> 💬 Laquelle tu t'accordes cette semaine ? Écris son numéro en commentaire.
+> 📩 Et envoie ce post à cette amie qui ne s'arrête jamais.
+
+**Hashtags :** #relax #takeiteasy #chargementale #bienetrefeminin #selfcare #mamanepuisee #slowlife #prendresoindesoi #femmesdumaroc #equilibredevie
+
+**Prompts photo pour Gemini (après le prompt de base) :**
+- Couverture : « Une femme marocaine d'environ 40 ans, allongée sur un canapé en lin beige, les yeux fermés, un plaid olive sur les jambes, une tasse de thé fumante sur une table basse en bois. Lumière douce de l'après-midi. Espace vide en haut. »
+- Permission 04 : « Une femme allongée sur un tapis berbère clair, les jambes posées contre un mur beige, les bras ouverts, le visage détendu. Vue de dessus. Espace vide en bas. »
+- Citation : « Une branche d'olivier posée sur un drap en lin froissé, dans une lumière dorée et calme. Grand espace vide au centre. »
