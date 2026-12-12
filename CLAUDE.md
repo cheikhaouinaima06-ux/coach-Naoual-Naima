@@ -56,3 +56,13 @@ Modèle de référence : carrousel « Tu te dis que c'est trop tard pour toi ? �
 - Couverture : photo recadrée en bandeau horizontal (~2,7:1), visage au centre.
 - Toujours noter les photos sur 10 avant de les insérer quand Naïma les envoie.
 - Pas d'emoji dans les visuels ; ton chaleureux, tutoiement.
+- Sans photo personnelle adaptée : photos libres de droits Pexels/Unsplash (jamais Unsplash+),
+  usage commercial autorisé ; ne jamais les présenter comme la famille de Naïma.
+
+### Contenu et crédibilité
+- Chiffres et faits santé : uniquement des études réelles et vérifiées, citées en petit sur la slide
+  (« Source : Auteur et al., Revue, année »), formulées en « associé à » (pas de promesse).
+- Mention « Ces conseils ne remplacent pas l'avis de ton médecin » dès qu'on parle d'analyses ou de santé.
+- S'inspirer de la structure des carrousels qui marchent, jamais copier textes, graphiques ou images.
+- Appel à l'action qui fait partager (« Envoie ce post à ta maman / ta sœur ») + question en commentaire.
+- Ne jamais dénigrer les compléments (Naïma est ambassadrice SNEP) ; pas de vente dans le carrousel.
