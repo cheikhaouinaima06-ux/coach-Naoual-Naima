@@ -83,3 +83,53 @@ Pose des questions d'abord, ne parle du projet SNEP qu'une fois que tu as compri
 - Couverture : « Une femme marocaine d'environ 40 ans, allongée sur un canapé en lin beige, les yeux fermés, un plaid olive sur les jambes, une tasse de thé fumante sur une table basse en bois. Lumière douce de l'après-midi. Espace vide en haut. »
 - Permission 04 : « Une femme allongée sur un tapis berbère clair, les jambes posées contre un mur beige, les bras ouverts, le visage détendu. Vue de dessus. Espace vide en bas. »
 - Citation : « Une branche d'olivier posée sur un drap en lin froissé, dans une lumière dorée et calme. Grand espace vide au centre. »
+
+---
+
+# النسخة بالدارجة (Légendes en darija)
+
+Les slides en darija se trouvent dans le sous-dossier `darija/` de chaque carrousel.
+Astuce : publie la version française et la version darija **à 2 ou 3 jours d'écart**, ou mets les deux dans le même carrousel (FR d'abord, puis darija).
+
+## 1. الـ CV المخفي ديال الماماوات
+> 14 عام. هادا هو الوقت اللي دوزت « فالدار ».
+> كيسميوها راحة. أنا كنسميها تكوين سريع فتسيير المشاريع، المالية، التفاوض والراحة ديال العائلة. 💛
+>
+> اليوم، رجعت لبلاصتي فالعالم المهني، ولكن بالشروط ديالي.
+> وبغيت كل مرا حبسات الخدمة ديالها تعرف حاجة وحدة: ما ضيعتي والو. راكي جمعتي.
+>
+> 👇 قوليلي فالكومنتير شنو هي المهارة اللي تعلمتيها بلا ما تحسي.
+
+**هاشتاغ:** #ماما_مغربية #المرأة_المغربية #بداية_جديدة #الثقة_في_النفس #المغرب #mamanentrepreneure #femmesdumaroc
+
+## 2. 5 عادات ديال الراحة فدقايق
+> « ما عنديش الوقت نتهلا فراسي. »
+> قلتها سنين. من بعد فهمت بلي الراحة ماشي ساعة زايدة فالنهار. راه تنظيم مزيان للدقايق اللي عندك ديجا. ⏳
+>
+> هاهوما 5 عادات ديالي كيدخلو فنهار الماما ولا المرا الخدامة.
+> 🔖 سجلي البوست وجاوبي بالرقم اللي غادي تجربي غدا!
+
+**هاشتاغ:** #صحة #روتين_صباحي #العناية_بالنفس #نصائح_صحية #المغرب #bienetre #wellness
+
+## 3. الـ Plan B: 5 أسئلة قبل ما تبداي
+> من بعد 14 عام ديال الراحة، سولت راسي هاد 5 الأسئلة قبل ما نبني الاستقلالية ديالي.
+> بلا وعود سحرية، بلا « ولي غنية ف30 يوم ». غير طريقة، تنظيم، وفريق باش نتقدمو.
+>
+> إلا كنتي حاسة براسك محبوسة، محتاجة لشي واحد من الناحية المادية، ولا كتقلبي على Plan B مزيان بلا ما تضحي بحياتك العائلية…
+> 📩 كتبي ليا « PLAN B » فالميساج. غادي نجاوبك أنا شخصيا.
+
+**هاشتاغ:** #استقلالية_مادية #المرأة_المقاولة #الخدمة_من_الدار #بداية_جديدة #المغرب #planb #independancefinanciere
+
+## 4. Relax, take it easy: 7 حقوق
+> طول 14 عام، كنت كنحساب بلي الأم المزيانة، المرا المزيانة… عمرها ما كتحبس.
+> كنت غالطة. 🌿
+>
+> ما يمكنش تهلاي فالناس وانتي خاوية من الداخل. داكشي علاش اليوم كنعطيك 7 حقوق. حافظي عليهم.
+>
+> 💬 شمن حق غادي تعطيه لراسك هاد السيمانة؟ كتبي الرقم ديالو فالكومنتير.
+> 📩 وصيفطي هاد البوست لصاحبتك اللي عمرها ما كتحبس.
+
+**هاشتاغ:** #ارتاحي #العناية_بالنفس #الراحة_النفسية #ماما_مغربية #المرأة_المغربية #relax #takeiteasy
+
+## الجواب على الميساج « PLAN B » (بالدارجة)
+> سلام [الاسم] 🤍 شكرا على الميساج ديالك! قبل كلشي، بغيت نتعرف عليك شوية: واش نتي ماما فالدار، خدامة، ولا بجوج؟ وشنو اللي خلاك تفكري فـ Plan B دابا؟
