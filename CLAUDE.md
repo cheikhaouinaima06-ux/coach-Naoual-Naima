@@ -1,0 +1,51 @@
+# Naïma Healthy Life — consignes permanentes
+
+Compte Instagram : **naima_healthy_life** (Casablanca). Cible : femmes de 30 à 60 ans
+(mamans au foyer, salariées) qui cherchent bien-être et liberté financière.
+
+## Charte des carrousels (à appliquer À CHAQUE carrousel)
+
+Modèle de référence : carrousel « Tu te dis que c'est trop tard pour toi ? » (1er décembre 2026).
+
+### Format
+- 1080 × 1350 px (4:5), une slide = une idée.
+- Marges : 84 px à gauche et en haut, ~150 px à droite (place pour la flèche), 100 px en bas.
+
+### Structure de chaque slide (de haut en bas)
+1. **« NAÏMA HEALTHY LIFE »** en haut à gauche, sur TOUTES les slides
+   (Anton, 28 px, espacement 0,14 em, vert olive foncé).
+2. Petit repère doré facultatif (« SIGNE 1 », « ASTUCE 2 »…), Anton 34 px.
+3. **Titre en français**, Anton, MAJUSCULES, 76–100 px, vert olive foncé.
+4. Petit trait doré (120 × 5 px).
+5. Texte en français : soit un paragraphe (Poppins 38 px), soit la phrase-clé
+   dans un **encadré vert olive** (texte blanc, Poppins semi-gras).
+6. **Version darija en bas**, en écriture arabe, dans un encadré sable arrondi
+   (Noto Sans Arabic 31 px, aligné à droite, 1 à 2 phrases).
+7. Flèche dorée « → » au milieu du bord droit (sauf dernière slide).
+
+### Slides particulières
+- **Slide 1 (couverture)** : « NAÏMA HEALTHY LIFE », photo de Naïma aux coins arrondis,
+  titre-question accrocheur, trait doré, encadré darija.
+- **Avant-dernière slide** : histoire perso + appel à l'action (« Commente MOT-CLÉ »).
+- **Dernière slide, toujours** : « MERCI ! » centré (Anton ~230 px, vert olive),
+  trait doré, « NAÏMA HEALTHY LIFE », bouton vert « DIRO B7ALI »,
+  encadré darija « شكرا ليكم على الكلام الطيب. / ديرو بحالي ».
+
+### Couleurs
+| Usage | Code |
+|---|---|
+| Fond crème | `#FBF8F1` |
+| Titres (vert olive foncé) | `#393D26` |
+| Encadré vert / MERCI / bouton | `#5D6937` |
+| Trait et flèche dorés | `#9D8048` |
+| Encadré darija (sable) | `#E5D7BC` |
+| Texte courant | `#2E2E2A` |
+
+### Polices (Google Fonts)
+- Titres et marque : **Anton**
+- Texte français : **Poppins** (400 / 600 / 700)
+- Darija : **Noto Sans Arabic**
+
+### Photos
+- Toujours une vraie photo de Naïma sur la slide 1 (visage visible, souriante, lumière naturelle).
+- Pas d'emoji dans les visuels ; ton chaleureux, tutoiement.
