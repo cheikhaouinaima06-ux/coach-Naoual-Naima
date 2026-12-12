@@ -22,6 +22,8 @@ Modèle de référence : carrousel « Tu te dis que c'est trop tard pour toi ? �
 6. **Version darija en bas**, en écriture arabe, dans un encadré sable arrondi
    (Noto Sans Arabic 31 px, aligné à droite, 1 à 2 phrases).
 7. Flèche dorée « → » au milieu du bord droit (sauf dernière slide).
+8. **Numéro de slide** « 01 / 10 » en haut à droite, sur la même ligne que le nom
+   (Anton 28 px, doré, espacement 0,14 em), sur TOUTES les slides.
 
 ### Slides particulières
 - **Slide 1 (couverture)** : « NAÏMA HEALTHY LIFE », photo de Naïma aux coins arrondis,
