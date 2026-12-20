@@ -28,7 +28,9 @@ Modèle de référence : carrousel « Tu te dis que c'est trop tard pour toi ? �
 ### Slides particulières
 - **Slide 1 (couverture)** : « NAÏMA HEALTHY LIFE », photo de Naïma aux coins arrondis,
   titre-question accrocheur, trait doré, encadré darija.
-- **Avant-dernière slide** : histoire perso + appel à l'action (« Commente MOT-CLÉ »).
+- **Histoire perso + appel à l'action** (« Commente MOT-CLÉ », « Envoie ce post à ta maman »).
+- **Avant-dernière slide : vente douce** (validée le 20/12/2026) : avatar de Naïma, « بغيتي الروتين ديالي؟ »,
+  bulle verte avec le mot-clé à envoyer en message privé (ex. « روتين / ROUTINE »), « sans pression, sans engagement ».
 - **Dernière slide, toujours** : « MERCI ! » centré (Anton ~230 px, vert olive),
   trait doré, « NAÏMA HEALTHY LIFE », bouton vert « DIRO B7ALI »,
   encadré darija « شكرا ليكم على الكلام الطيب. / ديرو بحالي ».
@@ -67,4 +69,6 @@ Modèle de référence : carrousel « Tu te dis que c'est trop tard pour toi ? �
 - Mention « Ces conseils ne remplacent pas l'avis de ton médecin » dès qu'on parle d'analyses ou de santé.
 - S'inspirer de la structure des carrousels qui marchent, jamais copier textes, graphiques ou images.
 - Appel à l'action qui fait partager (« Envoie ce post à ta maman / ta sœur ») + question en commentaire.
-- Ne jamais dénigrer les compléments (Naïma est ambassadrice SNEP) ; pas de vente dans le carrousel.
+- Ne jamais dénigrer les compléments (Naïma est ambassadrice SNEP).
+- Vente douce uniquement : invitation en message privé à la fin, **sans nom de produit, sans marque SNEP,
+  sans promesse santé** sur la slide. La présentation des produits et le lien SNEP se font en DM.
