@@ -72,3 +72,17 @@ Modèle de référence : carrousel « Tu te dis que c'est trop tard pour toi ? �
 - Ne jamais dénigrer les compléments (Naïma est ambassadrice SNEP).
 - Vente douce uniquement : invitation en message privé à la fin, **sans nom de produit, sans marque SNEP,
   sans promesse santé** sur la slide. La présentation des produits et le lien SNEP se font en DM.
+
+## Style « Ménopause v2 » (essai du 21/12/2026) — À DEMANDER avant chaque nouveau carrousel
+Appliqué uniquement au carrousel ménopause. Naïma veut qu'on lui **pose la question au début de chaque
+nouveau carrousel** : « On garde la charte habituelle, ou on applique tout ou partie du style Ménopause v2 ? »
+Ne jamais l'appliquer sans son accord. Éléments du style v2 :
+- Darija en grand en haut (Noto Sans Arabic gras, aligné à droite), français dans un encadré sable en bas
+  (Poppins 30 px, aligné à gauche, titre Anton 32 px), sources en 24 px.
+- Palette : fond `#F8F5EE`, vert `#5A6438`, sable `#E9DEC4`, texte `#2B301E`, doré `#A6894D`.
+- Icônes fines monochromes dans un rond vert à côté des titres (même icône sur la slide récap).
+- 1 ou 2 slides « temps fort » en palette inversée (fond vert plein, texte crème).
+- Chiffre choc visualisé (ex. 5 silhouettes, « 1 / 5 » au-dessus de la silhouette verte).
+- Fin en 2 slides : partage + commentaire, puis DM + petit « شكرا ليكم على الكلام الطيب • MERCI »
+  (pas de « MERCI ! » géant, pas de bouton « DIRO B7ALI »).
+- Photo de couverture détourée sur fond crème lumineux si le fond d'origine est chargé.
